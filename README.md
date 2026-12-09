@@ -201,5 +201,3 @@ Checkers/
 - [ArcKnight01](https://github.com/ArcKnight01): Repository owner.
 
 ## Notes
-
-- The README from before the coding-standards reformat is kept as [`README_OLD.md`](README_OLD.md).
